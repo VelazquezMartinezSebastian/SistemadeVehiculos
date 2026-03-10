@@ -1,4 +1,4 @@
-public class Auto extends Vehiculo {
+public class Auto extends Vehiculo  {
     protected int numeroPuertas;
     protected String tipoCombustible;
 
