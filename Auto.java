@@ -9,5 +9,12 @@ public class Auto extends Vehiculo  {
         this.numeroPuertas = numeroPuertas;
         this.tipoCombustible = tipoCombustible;
     }
+    public void tocarClaxon() {
+        System.out.println("El auto " + getMarca() + " toca el claxon");
+    }
+
+    public void mostrarPuertas() {
+        System.out.println("Numero de puertas: " + numeroPuertas);
+    }
     
 }
